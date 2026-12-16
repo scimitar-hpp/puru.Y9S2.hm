@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="vendor\imgui\RauchUi\addons">
+      <UniqueIdentifier>{1D76655B-09E0-5DDF-BBCB-48328C9EEA1C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\menu">
+      <UniqueIdentifier>{6D365EA6-D3EC-5572-96DC-A6D6AE8B9FDB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi">
+      <UniqueIdentifier>{484304D7-7D48-5CD8-B639-8665EFA324A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\buttons">
+      <UniqueIdentifier>{D469FBA9-315F-561D-9082-60F965710677}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\checkboxes">
+      <UniqueIdentifier>{8DDE9B9F-537E-505D-98D5-0005C3133C74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\colors">
+      <UniqueIdentifier>{388A08A4-F2D2-5AA0-9E76-DCF5A7343BAD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\core">
+      <UniqueIdentifier>{EACC2A49-8BA1-50DA-9079-D8DBAC66217D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\dropdowns">
+      <UniqueIdentifier>{8996CBA7-865A-558D-A8CB-0701FCDEE5AE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\inputs">
+      <UniqueIdentifier>{3C0E890A-C8A0-50A0-A6FA-195820E368C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\keybinds">
+      <UniqueIdentifier>{D6287DE4-EBF4-545B-9E73-E9AD0CA84DA7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\layout">
+      <UniqueIdentifier>{C2E1FD12-46FA-5BBA-B7BC-8BC57E8B9445}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\notifications">
+      <UniqueIdentifier>{DDCF83C1-2BCC-5780-90CD-2F788F1EE855}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\sliders">
+      <UniqueIdentifier>{50F54147-1BCF-510D-89C4-136F6CE1EB4F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui\RauchUi\style">
+      <UniqueIdentifier>{5233D656-A00A-534F-A4A2-4C3B08FFF348}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{A1B2C3D4-0001-4000-8000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor">
+      <UniqueIdentifier>{A1B2C3D4-0002-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\imgui">
+      <UniqueIdentifier>{A1B2C3D4-0003-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\safetyhook">
+      <UniqueIdentifier>{A1B2C3D4-0004-4000-8000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\crashcatch">
+      <UniqueIdentifier>{A1B2C3D4-0005-4000-8000-000000000005}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\dllmain.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hooks.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\menu\menu.cpp">
+      <Filter>src\menu</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\addons\addons.cpp">
+      <Filter>vendor\imgui\RauchUi\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\buttons\buttons.cpp">
+      <Filter>vendor\imgui\RauchUi\buttons</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\checkboxes\checkboxes.cpp">
+      <Filter>vendor\imgui\RauchUi\checkboxes</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\colors\colors.cpp">
+      <Filter>vendor\imgui\RauchUi\colors</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\core\core.cpp">
+      <Filter>vendor\imgui\RauchUi\core</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\dropdowns\dropdowns.cpp">
+      <Filter>vendor\imgui\RauchUi\dropdowns</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\inputs\inputs.cpp">
+      <Filter>vendor\imgui\RauchUi\inputs</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\keybinds\keybinds.cpp">
+      <Filter>vendor\imgui\RauchUi\keybinds</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\layout\layout.cpp">
+      <Filter>vendor\imgui\RauchUi\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\notifications\notifications.cpp">
+      <Filter>vendor\imgui\RauchUi\notifications</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\sliders\sliders.cpp">
+      <Filter>vendor\imgui\RauchUi\sliders</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\RauchUi\style\style.cpp">
+      <Filter>vendor\imgui\RauchUi\style</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_impl_dx11.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_impl_win32.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp">
+      <Filter>vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\safetyhook\safetyhook.cpp">
+      <Filter>vendor\safetyhook</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\safetyhook\Zydis.c">
+      <Filter>vendor\safetyhook</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils\cmd\Engine.cpp" />
+    <ClCompile Include="src\utils\rendering\rendering.cpp" />
+    <ClCompile Include="src\game\classdescriptordata.cpp" />
+    <ClCompile Include="src\utils\rendering\texture_loader.cpp" />
+    <ClCompile Include="src\utils\rendering\gadget_textures.cpp" />
+    <ClCompile Include="src\utils\rendering\operator_textures.cpp" />
+    <ClCompile Include="src\puru\features\visuals.cpp" />
+    <ClCompile Include="src\puru\features\rappelfly.cpp" />
+    <ClCompile Include="src\puru\features\getNearestEntity.cpp" />
+    <ClCompile Include="src\puru\features\debug_dev.cpp" />
+    <ClCompile Include="src\puru\features\vault_tp.cpp" />
+    <ClCompile Include="src\puru\features\third_person.cpp" />
+    <ClCompile Include="src\puru\features\display_options.cpp" />
+    <ClCompile Include="src\puru\features\fov.cpp" />
+    <ClCompile Include="src\puru\glow\midhooks.cpp" />
+    <ClCompile Include="src\puru\glow\glow.cpp" />
+    <ClCompile Include="src\puru\features\ragebot.cpp" />
+    <ClCompile Include="src\puru\features\aspect_ratio.cpp" />
+    <ClCompile Include="src\puru\glow\light.cpp" />
+    <ClCompile Include="src\puru\features\ghosting.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\hooks.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\menu\menu.h">
+      <Filter>src\menu</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\RauchUi.h">
+      <Filter>vendor\imgui\RauchUi</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\addons\addons.h">
+      <Filter>vendor\imgui\RauchUi\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\buttons\buttons.h">
+      <Filter>vendor\imgui\RauchUi\buttons</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\checkboxes\checkboxes.h">
+      <Filter>vendor\imgui\RauchUi\checkboxes</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\colors\colors.h">
+      <Filter>vendor\imgui\RauchUi\colors</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\core\core.h">
+      <Filter>vendor\imgui\RauchUi\core</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\dropdowns\dropdowns.h">
+      <Filter>vendor\imgui\RauchUi\dropdowns</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\inputs\inputs.h">
+      <Filter>vendor\imgui\RauchUi\inputs</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\keybinds\keybinds.h">
+      <Filter>vendor\imgui\RauchUi\keybinds</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\layout\layout.h">
+      <Filter>vendor\imgui\RauchUi\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\notifications\notifications.h">
+      <Filter>vendor\imgui\RauchUi\notifications</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\sliders\sliders.h">
+      <Filter>vendor\imgui\RauchUi\sliders</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\RauchUi\style\style.h">
+      <Filter>vendor\imgui\RauchUi\style</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\crashcatch\CrashCatch.hpp">
+      <Filter>vendor\crashcatch</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imconfig.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_impl_dx11.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_impl_win32.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_internal.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_textedit.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_truetype.h">
+      <Filter>vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\safetyhook\safetyhook.hpp">
+      <Filter>vendor\safetyhook</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\safetyhook\Zydis.h">
+      <Filter>vendor\safetyhook</Filter>
+    </ClInclude>
+    <ClInclude Include="src\puru\features.h" />
+    <ClInclude Include="src\utils\cmd\Engine.h" />
+    <ClInclude Include="src\utils\defs\ida_defs.h" />
+    <ClInclude Include="src\utils\math\havok_math.h" />
+    <ClInclude Include="src\utils\memory\memory.h" />
+    <ClInclude Include="src\utils\rendering\rendering.h" />
+    <ClInclude Include="src\utils\rendering\tracers.h" />
+    <ClInclude Include="src\utils\spoof_call\spoof_call.h" />
+    <ClInclude Include="src\utils\crc32.h" />
+    <ClInclude Include="src\game\scimitar.h" />
+    <ClInclude Include="src\game\AnvilNext.h" />
+    <ClInclude Include="src\game\classdescriptordata.h" />
+    <ClInclude Include="src\game\enums.h" />
+    <ClInclude Include="src\utils\rendering\texture_loader.h" />
+    <ClInclude Include="src\utils\rendering\rappel_icon_data.h" />
+    <ClInclude Include="src\utils\rendering\gadget_icons_data.h" />
+    <ClInclude Include="src\utils\rendering\gadget_textures.h" />
+    <ClInclude Include="src\utils\rendering\operator_icons_data.h" />
+    <ClInclude Include="src\utils\rendering\operator_textures.h" />
+    <ClInclude Include="vendor\tweeny\tweeny.h" />
+    <ClInclude Include="src\utils\rendering\vault_icon.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\xorstr.h" />
+    <ClInclude Include="src\game\physicsworld.h" />
+    <ClInclude Include="src\game\testing\scimitar_dev.h" />
+    <ClInclude Include="src\puru\glow\midhooks.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="src\utils\spoof_call\asm\spoof.asm" />
+    <MASM Include="src\utils\spoof_call\asm\vmprotection.asm" />
+  </ItemGroup>
+</Project>

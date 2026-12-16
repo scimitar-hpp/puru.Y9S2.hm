@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{6F1C2B7A-3D4E-4A8B-9C0D-1E2F3A4B5C6D}</ProjectGuid>
+    <RootNamespace>ImGuiDll</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>puru_newblood</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup>
+    <OutDir>$(SolutionDir)bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)vendor\imgui;$(ProjectDir)vendor\safetyhook;$(ProjectDir)vendor\crashcatch;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Debug'">
+    <ClCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Release'">
+    <ClCompile>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\dllmain.cpp" />
+    <ClCompile Include="src\game\classdescriptordata.cpp" />
+    <ClCompile Include="src\hooks.cpp" />
+    <ClCompile Include="src\menu\menu.cpp" />
+    <ClCompile Include="src\puru\features\aspect_ratio.cpp" />
+    <ClCompile Include="src\puru\features\debug_dev.cpp" />
+    <ClCompile Include="src\puru\features\display_options.cpp" />
+    <ClCompile Include="src\puru\features\fov.cpp" />
+    <ClCompile Include="src\puru\features\ghosting.cpp" />
+    <ClCompile Include="src\puru\features\ragebot.cpp" />
+    <ClCompile Include="src\puru\features\rappelfly.cpp" />
+    <ClCompile Include="src\puru\features\getNearestEntity.cpp" />
+    <ClCompile Include="src\puru\features\third_person.cpp" />
+    <ClCompile Include="src\puru\features\vault_tp.cpp" />
+    <ClCompile Include="src\puru\features\visuals.cpp" />
+    <ClCompile Include="src\puru\glow\glow.cpp" />
+    <ClCompile Include="src\puru\glow\light.cpp" />
+    <ClCompile Include="src\puru\glow\midhooks.cpp" />
+    <ClCompile Include="src\utils\cmd\Engine.cpp" />
+    <ClCompile Include="src\utils\rendering\gadget_textures.cpp" />
+    <ClCompile Include="src\utils\rendering\operator_textures.cpp" />
+    <ClCompile Include="src\utils\rendering\rendering.cpp" />
+    <ClCompile Include="src\utils\rendering\texture_loader.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\addons\addons.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\buttons\buttons.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\checkboxes\checkboxes.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\colors\colors.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\core\core.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\dropdowns\dropdowns.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\inputs\inputs.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\keybinds\keybinds.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\layout\layout.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\notifications\notifications.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\sliders\sliders.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\style\style.cpp" />
+    <ClCompile Include="vendor\imgui\imgui.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="vendor\safetyhook\safetyhook.cpp" />
+    <ClCompile Include="vendor\safetyhook\Zydis.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\game\classdescriptordata.h" />
+    <ClInclude Include="src\game\enums.h" />
+    <ClInclude Include="src\game\AnvilNext.h" />
+    <ClInclude Include="src\game\physicsworld.h" />
+    <ClInclude Include="src\game\scimitar.h" />
+    <ClInclude Include="src\game\testing\scimitar_dev.h" />
+    <ClInclude Include="src\hooks.hpp" />
+    <ClInclude Include="src\menu\menu.h" />
+    <ClInclude Include="src\puru\features.h" />
+    <ClInclude Include="src\puru\glow\midhooks.h" />
+    <ClInclude Include="src\utils\cmd\Engine.h" />
+    <ClInclude Include="src\utils\crc32.h" />
+    <ClInclude Include="src\utils\defs\ida_defs.h" />
+    <ClInclude Include="src\utils\math\havok_math.h" />
+    <ClInclude Include="src\utils\memory\memory.h" />
+    <ClInclude Include="src\utils\rendering\gadget_icons_data.h" />
+    <ClInclude Include="src\utils\rendering\gadget_textures.h" />
+    <ClInclude Include="src\utils\rendering\operator_icons_data.h" />
+    <ClInclude Include="src\utils\rendering\operator_textures.h" />
+    <ClInclude Include="src\utils\rendering\rappel_icon_data.h" />
+    <ClInclude Include="src\utils\rendering\rendering.h" />
+    <ClInclude Include="src\utils\rendering\texture_loader.h" />
+    <ClInclude Include="src\utils\rendering\tracers.h" />
+    <ClInclude Include="src\utils\rendering\vault_icon.h" />
+    <ClInclude Include="src\utils\spoof_call\spoof_call.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\RauchUi.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\addons\addons.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\buttons\buttons.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\checkboxes\checkboxes.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\colors\colors.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\core\core.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\dropdowns\dropdowns.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\inputs\inputs.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\keybinds\keybinds.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\layout\layout.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\notifications\notifications.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\sliders\sliders.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\style\style.h" />
+    <ClInclude Include="vendor\crashcatch\CrashCatch.hpp" />
+    <ClInclude Include="vendor\imgui\imconfig.h" />
+    <ClInclude Include="vendor\imgui\imgui.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="vendor\imgui\imgui_internal.h" />
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h" />
+    <ClInclude Include="vendor\imgui\imstb_textedit.h" />
+    <ClInclude Include="vendor\imgui\imstb_truetype.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\xorstr.h" />
+    <ClInclude Include="vendor\safetyhook\safetyhook.hpp" />
+    <ClInclude Include="vendor\safetyhook\Zydis.h" />
+    <ClInclude Include="vendor\tweeny\tweeny.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="src\utils\spoof_call\asm\spoof.asm">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <FileType>Document</FileType>
+    </MASM>
+    <MASM Include="src\utils\spoof_call\asm\vmprotection.asm">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <DeploymentContent Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DeploymentContent>
+      <FileType>Document</FileType>
+    </MASM>
+  </ItemGroup>
+  <PropertyGroup>
+    <SourceDirectories Condition="Exists('$(MSBuildProjectDirectory)\src')">$([System.IO.Directory]::GetDirectories('$(MSBuildProjectDirectory)\src', '*', System.IO.SearchOption.AllDirectories))</SourceDirectories>
+    <VendorDirectories Condition="Exists('$(MSBuildProjectDirectory)\vendor')">$([System.IO.Directory]::GetDirectories('$(MSBuildProjectDirectory)\vendor', '*', System.IO.SearchOption.AllDirectories))</VendorDirectories>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(MSBuildProjectDirectory)\src;$(SourceDirectories);$(VendorDirectories);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <StringPooling Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</StringPooling>
+    </ClCompile>
+    <Link>
+      <LinkTimeCodeGeneration Condition="'$(Configuration)|$(Platform)'=='Release|x64'">UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>

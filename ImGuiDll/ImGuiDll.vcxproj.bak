@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{6F1C2B7A-3D4E-4A8B-9C0D-1E2F3A4B5C6D}</ProjectGuid>
+    <RootNamespace>ImGuiDll</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>puru</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup>
+    <OutDir>$(SolutionDir)bin\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)obj\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)vendor\imgui;$(ProjectDir)vendor\safetyhook;$(ProjectDir)vendor\crashcatch;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Debug'">
+    <ClCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)'=='Release'">
+    <ClCompile>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\dllmain.cpp" />
+    <ClCompile Include="src\hooks.cpp" />
+    <ClCompile Include="src\menu\menu.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\addons\addons.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\buttons\buttons.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\checkboxes\checkboxes.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\colors\colors.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\core\core.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\dropdowns\dropdowns.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\inputs\inputs.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\keybinds\keybinds.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\layout\layout.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\notifications\notifications.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\sliders\sliders.cpp" />
+    <ClCompile Include="vendor\imgui\RauchUi\style\style.cpp" />
+    <ClCompile Include="vendor\imgui\imgui.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="vendor\safetyhook\safetyhook.cpp" />
+    <ClCompile Include="vendor\safetyhook\Zydis.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\hooks.hpp" />
+    <ClInclude Include="src\menu\menu.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\RauchUi.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\addons\addons.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\buttons\buttons.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\checkboxes\checkboxes.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\colors\colors.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\core\core.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\dropdowns\dropdowns.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\inputs\inputs.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\keybinds\keybinds.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\layout\layout.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\notifications\notifications.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\sliders\sliders.h" />
+    <ClInclude Include="vendor\imgui\RauchUi\style\style.h" />
+    <ClInclude Include="vendor\crashcatch\CrashCatch.hpp" />
+    <ClInclude Include="vendor\imgui\imconfig.h" />
+    <ClInclude Include="vendor\imgui\imgui.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="vendor\imgui\imgui_internal.h" />
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h" />
+    <ClInclude Include="vendor\imgui\imstb_textedit.h" />
+    <ClInclude Include="vendor\imgui\imstb_truetype.h" />
+    <ClInclude Include="vendor\safetyhook\safetyhook.hpp" />
+    <ClInclude Include="vendor\safetyhook\Zydis.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
